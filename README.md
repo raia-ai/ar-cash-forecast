@@ -48,11 +48,14 @@ rows, totals rows, multiple sheets, text dates and formatted amounts are handled
 from invoices that have been paid. An open-items-only aging report is refused with error
 `NO_PAID_DATE`. About 12 months of history or more works best.
 
-Sample files are in `examples/`:
+Sample files are in `examples/`, from two fictional companies:
 
-- `sample_ar.csv`: 5,644 invoices, 260 customers, 7 currencies, 8 countries, Jan 2024 – Nov 2026
-- `sample_ar_messy.xlsx`: the same data the way real exports look (title rows, odd headers, two sheets, text dates, a totals row)
-- `sample_ar_open_items_only.csv`: open items only, with no payment history, which the tool must refuse
+| File | Company | What it tests |
+|---|---|---|
+| `sample_ar.csv` | Maple Ridge (seed 42) | **Clean** export: 5,644 invoices, 260 customers, 7 currencies, 8 countries, Jan 2024 – Nov 2026 |
+| `sample_ar_messy.csv` | Northgate (seed 2026) | **Messy** European ERP export: 3,663 invoices plus 40 credit notes, semicolon-separated, Windows-1252, dd.mm.yyyy dates, 1.234,56 amounts, ERP column names, country names spelled out, quoted names containing `;`, 25 duplicate rows, 104 missing due dates, blank lines, subtotal and total rows |
+| `sample_ar_messy.xlsx` | Maple Ridge | The clean data as a messy Excel file (title rows, odd headers, two sheets, text dates, totals row); gives the same results as `sample_ar.csv` |
+| `sample_ar_open_items_only.csv` | Maple Ridge | Open items only, with no payment history, which the tool must refuse |
 
 ## Quick start
 
@@ -156,7 +159,7 @@ fraction of a percent; `arcast verify` reports that case as "PASS (within tolera
 ## Development
 
 ```bash
-uv run pytest -q                                   # 26 tests, about 25 seconds
+uv run pytest -q                                   # 29 tests, about 25 seconds
 uv run python scripts/eval_backtests.py            # accuracy at six dates
 uv run python scripts/make_examples.py             # regenerate examples/
 uv run python scripts/make_expected.py             # re-record expected/ after a deliberate change

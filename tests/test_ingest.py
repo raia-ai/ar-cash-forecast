@@ -42,7 +42,8 @@ def test_parse_date(raw, order, expected):
 
 @pytest.mark.parametrize(
     "raw,expected",
-    [("$1,234.56", 1234.56), ("(250.00)", -250.0), ("1.234,56", 1234.56), ("€99", 99.0), ("kr 1 200,50", 1200.5), ("", None)],
+    [("$1,234.56", 1234.56), ("(250.00)", -250.0), ("1.234,56", 1234.56), ("€99", 99.0), ("kr 1 200,50", 1200.5),
+     ("CAD -708,08", -708.08), ("250.00-", -250.0), ("", None)],
 )
 def test_parse_amount(raw, expected):
     assert parse_amount(raw) == expected
@@ -75,3 +76,22 @@ def test_day_first_file_and_cleanup(tmp_path):
     assert df.loc[1, "due_date"] == pd.Timestamp("2025-03-17")  # assumed net 30
     assert df.loc[0, "country"] == ""  # EUR does not identify a country
     assert any("duplicate" in w for w in rep.warnings)
+
+
+def test_messy_european_csv_recovers_every_invoice(tmp_path):
+    """Semicolons, cp1252, dd.mm.yyyy, 1.234,56, duplicates, credit notes, totals rows."""
+    from arcast.generate import generate, write_messy_csv
+
+    src = generate(seed=11, n_customers=60)
+    p = tmp_path / "messy.csv"
+    planted = write_messy_csv(src, p, seed=11)
+    df, rep = load_invoices(p)
+    assert rep.date_order == "day-first"
+    assert set(df["invoice_id"]) == set(src["invoice_id"])  # credit notes and duplicates gone
+    merged = df.merge(src, on="invoice_id", suffixes=("", "_src"))
+    assert (merged["amount"].round(2) == merged["amount_src"].astype(float).round(2)).all()
+    assert (merged["country"] == merged["country_src"]).all()
+    text = " ".join(rep.warnings)
+    assert f"Removed {planted['duplicates']} duplicate" in text
+    assert f"Excluded {planted['credit_notes']} credit note" in text
+    assert f"{planted['missing_due_dates']} invoice(s) had no due date" in text

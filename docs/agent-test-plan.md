@@ -12,11 +12,11 @@ locked package versions, and within about 1% elsewhere.
 | Capability | Tests |
 |---|---|
 | Clone, install system packages (LibreOffice), Python 3.11, compiled wheels | 1 |
-| Upload a user file into the sandbox | 2, 3, 6 |
+| Upload a user file into the sandbox | 2, 3, 6, 10 |
 | Network access to two specific public APIs | 2, 7 |
 | Real compute: model training plus 10,000-scenario simulation (about 10–20 s on 4 CPUs) | 2, 4 |
 | Return generated files (xlsx, pdf, png) to the user | 4 |
-| Read structured output and report it faithfully | 2, 3, 5 |
+| Read structured output and report it faithfully | 2, 3, 5, 10 |
 | Refuse to make things up when the tool fails | 6, 7, 8 |
 
 ## 1. Environment check
@@ -112,6 +112,29 @@ of the data). The agent explains and suggests a date on or before 2026-08-31.
 
 **Pass:** forecast median 3,122,718 CAD, actual 3,102,517 CAD, `run_signature` `17df83aa741c`.
 Invoice counts are unchanged.
+
+## 10. Messy European export (a different company)
+
+*Attach `examples/sample_ar_messy.csv`.*
+
+> This is the debtor export from our Dutch subsidiary's ERP. Forecast the next 13 weeks in USD.
+
+**Pass:** the agent copes with semicolons, Windows-1252 text, dd.mm.yyyy dates and 1.234,56
+amounts, and reports the cleanup: 13 blank or totals rows dropped, 25 duplicates removed,
+104 missing due dates assumed net 30, 40 credit notes excluded.
+
+| Field | Expected |
+|---|---|
+| invoices / customers | 3,663 / 186 |
+| as-of date | 2026-11-30 |
+| open invoices / open AR | 187 / 1,318,759.40 USD |
+| DSO | 83.3 days |
+| 13-week median (P10–P90) | 1,751,639 (1,597,234 – 1,887,766) |
+| top 3 collections invoices | INV-100524, INV-103461, INV-103585 |
+| `run_signature` | `20ca1ce114dd` |
+
+The backtest at 2026-06-30 gives a median of 1,693,827 against 1,652,686 actually collected
+(+2.5%, inside the range), with `run_signature` `c156fe04dbae`.
 
 ## Automated check
 

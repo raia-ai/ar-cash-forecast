@@ -246,7 +246,7 @@ def parse_amount(v: object) -> float | None:
     s = str(v).strip()
     if not s or s.lower() in ("nan", "none", "null", "-"):
         return None
-    neg = s.startswith("(") and s.endswith(")") or s.endswith("-") or s.startswith("-")
+    neg = (s.startswith("(") and s.endswith(")")) or s.endswith("-") or re.search(r"(^|[^\d])-\s*\d", s) is not None
     s = re.sub(r"[^\d.,]", "", s)
     if not s:
         return None

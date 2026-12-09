@@ -363,3 +363,101 @@ def write_messy_xlsx(df: pd.DataFrame, path: str | Path, seed: int = 42) -> None
     notes.write(0, 0, "Exported from the billing system. Amounts are in each invoice's own currency.")
     notes.write(1, 0, "Blank 'Date Paid' means the invoice was still open on the report date.")
     wb.close()
+
+
+COUNTRY_LONG = {
+    "US": "United States", "CA": "Canada", "GB": "United Kingdom", "NL": "Netherlands",
+    "DE": "Germany", "AU": "Australia", "NZ": "New Zealand", "SE": "Sweden",
+}
+
+
+def _eu_number(x: float) -> str:
+    """1234.5 -> '1.234,50'"""
+    s = f"{abs(x):,.2f}".replace(",", "_").replace(".", ",").replace("_", ".")
+    return f"-{s}" if x < 0 else s
+
+
+def write_messy_csv(df: pd.DataFrame, path: str | Path, seed: int = 2026) -> dict:
+    """Write a ledger the way a European ERP's 'debtor items' export often looks.
+
+    Semicolon separators, Windows-1252 encoding, day-first dates (dd.mm.yyyy), comma decimals,
+    two title rows, ERP-style column names, countries spelled out, a few accented and quoted
+    customer names, some amounts with a currency prefix, re-exported duplicate rows, credit notes,
+    missing due dates, blank lines, a subtotal and a grand-total row. Returns counts of each
+    problem planted, so tests can check the reader catches them all.
+    """
+    rng = np.random.default_rng(seed)
+    out = df.copy()
+    # accented and delimiter-containing names, to test encoding and quoting
+    renames = {}
+    for cid in sorted(out["customer_id"].unique())[:: max(len(out["customer_id"].unique()) // 6, 1)][:6]:
+        name = out.loc[out["customer_id"] == cid, "customer_name"].iloc[0]
+        renames[cid] = name.replace("Hotel", "Hôtel").replace("Group", "Groupe; Holdings") if rng.random() < 0.5 else name + " (Zürich branch)"
+    out["customer_name"] = [renames.get(c, n) for c, n in zip(out["customer_id"], out["customer_name"])]
+
+    records = out.to_dict("records")
+    # credit notes against random paid invoices
+    credit_notes = []
+    for i, r in enumerate(rng.choice(len(records), size=40, replace=False)):
+        src = records[int(r)]
+        cn = dict(src)
+        cn["invoice_id"] = f"CN-{70000 + i}"
+        cn["invoice_type"] = "Credit Note"
+        cn["amount"] = f"{-round(float(src['amount']) * rng.uniform(0.1, 1.0), 2):.2f}"
+        credit_notes.append(cn)
+    records += credit_notes
+    records.sort(key=lambda r: (r["invoice_date"], r["invoice_id"]))
+    missing_due = 0
+    for r in records:
+        if rng.random() < 0.03:
+            r["due_date"] = ""
+            missing_due += 1
+    dup_idx = set(int(i) for i in rng.choice(len(records), size=25, replace=False))
+
+    def fmt_date(s: str) -> str:
+        return "" if not s else dt.date.fromisoformat(s).strftime("%d.%m.%Y")
+
+    header = ["Document No", "Debtor ID", "Debtor Name", "Industry", "Country", "Curr.", "Category",
+              "Doc. Date", "Net Due Date", "Amount LC", "Clearing Date"]
+    lines: list[list[str]] = [
+        ["Northgate Vertical Software B.V. - Debiteurenposten / Debtor items export (SYNTHETIC TEST DATA)"],
+        ["Run date: 30.11.2026", "", "User: FINANCE01"],
+        [],
+        header,
+    ]
+    blank_rows = 0
+    for k, r in enumerate(records):
+        amt = float(r["amount"])
+        amount_txt = _eu_number(amt)
+        if rng.random() < 0.05:
+            amount_txt = f"{r['currency']} {amount_txt}"
+        row = [
+            r["invoice_id"], r["customer_id"], r["customer_name"], r["segment"], COUNTRY_LONG[r["country"]],
+            r["currency"], r["invoice_type"], fmt_date(r["invoice_date"]), fmt_date(r["due_date"]), amount_txt,
+            fmt_date(r["paid_date"]),
+        ]
+        lines.append(row)
+        if k in dup_idx:
+            lines.append(list(row))
+        if rng.random() < 0.004:
+            lines.append([])
+            blank_rows += 1
+        if k == len(records) // 2:
+            lines.append(["Subtotal", "", "", "", "", "", "", "", "", _eu_number(sum(float(x["amount"]) for x in records[: k + 1])), ""])
+    lines.append([])
+    lines.append(["Grand total (mixed currencies)", "", "", "", "", "", "", "", "", _eu_number(sum(float(x["amount"]) for x in records)), ""])
+
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="cp1252", newline="") as f:
+        import csv
+
+        w = csv.writer(f, delimiter=";", lineterminator="\r\n")
+        w.writerows(lines)
+    return {
+        "invoices": len(df),
+        "credit_notes": len(credit_notes),
+        "duplicates": len(dup_idx),
+        "missing_due_dates": missing_due,
+        "blank_lines": blank_rows + 2,
+        "renamed_customers": len(renames),
+    }
