@@ -1,0 +1,51 @@
+{
+  "description": "Reference backtest of examples/sample_ar.csv. `arcast verify` reruns it and compares. Hashes and open AR must match exactly; forecast totals within 2-3%; the run signature matches exactly on the same platform and library versions.",
+  "params": {
+    "input": "examples/sample_ar.csv",
+    "as_of": "2026-06-30",
+    "currency": "USD",
+    "weeks": 13,
+    "sims": 10000,
+    "seed": 7,
+    "top": 20
+  },
+  "expected": {
+    "input_sha256": "641d5ff79aae1a81565c8a864142b338a1bde77ce5dbfd02d8a2f2871bf2c5a0",
+    "fx_rates_sha256": "0aa0e797e0eb1ea53289bece9d052be9c346b2b14645ec4e9db448b79f27b0d8",
+    "holidays_sha256": "9c88380b24b1e728c05d5a15a0b34f693532b46e73d0738f5d07f4439f8714f2",
+    "open_invoices": 256,
+    "open_ar": 1367406.64,
+    "forecast_total_p10": 2046044.11,
+    "forecast_total_p50": 2200070.16,
+    "forecast_total_p90": 2379153.82,
+    "run_signature": "cf92976fab2a",
+    "actual_total": 2179412.86
+  },
+  "reference_backtest": {
+    "actual_total": 2179412.86,
+    "actual_from_open_ar": 1090409.09,
+    "actual_from_new_billings": 1089003.77,
+    "forecast_total_p50": 2200070.16,
+    "total_error_pct": 0.95,
+    "total_within_p10_p90": true,
+    "weekly_mape": 0.2409,
+    "weeks_within_p10_p90": 12,
+    "open_ar_runoff_error_pct": 7.26
+  },
+  "reference_collections_top5": [
+    "INV-102823",
+    "INV-104219",
+    "INV-104269",
+    "INV-103461",
+    "INV-100949"
+  ],
+  "reference_slowing_customers": [
+    "C10777",
+    "C10539",
+    "C10406",
+    "C10973",
+    "C11001",
+    "C10392",
+    "C11638"
+  ]
+}

@@ -1,0 +1,271 @@
+invoice_id,customer_id,customer_name,segment,country,currency,invoice_type,invoice_date,due_date,amount
+INV-100024,C10343,Ashbrook Contracting,Construction,US,USD,Subscription,2024-01-01,2024-01-31,4400.00
+INV-100125,C11645,Harbor Inns,Hospitality,US,USD,Subscription,2024-01-01,2024-01-31,610.00
+INV-100169,C10259,Alderbank Water Utility,Utilities,CA,CAD,Subscription,2024-02-01,2024-03-02,6870.00
+INV-100338,C10693,Sterling Hotel Group,Hospitality,CA,CAD,Subscription,2024-03-01,2024-03-16,5060.00
+INV-100374,C11260,Westerfold Unified Schools,K-12 Education,US,USD,Subscription,2024-03-01,2024-03-31,410.00
+INV-100482,C10651,Highland Academy,K-12 Education,GB,GBP,Subscription,2024-04-01,2024-05-01,660.00
+INV-100502,C10882,Township of Oakhurst Vale,Municipal Government,NZ,NZD,Subscription,2024-04-01,2024-05-16,1700.00
+INV-100788,C10833,Riverbend Inns,Hospitality,DE,EUR,Subscription,2024-06-01,2024-07-01,10600.00
+INV-100804,C11071,Tidewater Dental Group,Healthcare Clinics,US,USD,Subscription,2024-06-01,2024-07-01,1240.00
+INV-100808,C11113,Pinecrest Hollow School District,K-12 Education,US,USD,Subscription,2024-06-01,2024-07-16,3120.00
+INV-100949,C10931,Foxmeadow School District,K-12 Education,CA,CAD,Subscription,2024-07-01,2024-07-31,18400.00
+INV-101026,C10042,Aspen & Partners Legal,Legal Services,GB,GBP,Professional Services,2024-07-06,2024-08-05,4358.55
+INV-101075,C10581,Kestrel Point Legal Aid,Legal Services,NL,EUR,Subscription,2024-08-01,2024-08-31,1350.00
+INV-101157,C11757,Village of Bramblegate,Municipal Government,US,USD,Subscription,2024-08-01,2024-08-31,4940.00
+INV-101341,C10217,Willow Builders,Construction,US,USD,Subscription,2024-10-01,2024-11-30,6500.00
+INV-101389,C10770,Prairie Food Bank,Non-profit,SE,SEK,Subscription,2024-10-01,2024-10-31,8090.00
+INV-101435,C11323,Foxmeadow Community Foundation,Non-profit,AU,AUD,Subscription,2024-10-01,2024-10-31,2240.00
+INV-101470,C11715,Falcon Food Bank,Non-profit,US,USD,Subscription,2024-10-01,2024-10-31,1120.00
+INV-101657,C10294,Brindlewood Public Utilities,Utilities,CA,CAD,Subscription,2024-12-01,2024-12-31,3930.00
+INV-101827,C10546,Northcliff Legal Aid,Legal Services,SE,SEK,Subscription,2025-01-01,2025-01-31,40986.40
+INV-101883,C11183,Corrowmere Physiotherapy,Healthcare Clinics,US,USD,Subscription,2025-01-01,2025-01-31,2028.00
+INV-101971,C10315,Bright Family Clinic,Healthcare Clinics,US,USD,Subscription,2025-02-01,2025-03-03,1830.40
+INV-102032,C11022,Willow Hotel Group,Hospitality,NZ,NZD,Subscription,2025-02-01,2025-03-03,5210.40
+INV-102211,C11470,City of Ironvale,Municipal Government,CA,CAD,Subscription,2025-03-01,2025-04-15,5647.20
+INV-102317,C10679,Bayview Valley Transit,Public Transit,SE,SEK,Subscription,2025-04-01,2025-05-01,10774.40
+INV-102439,C10091,Cedar Family Clinic,Healthcare Clinics,NZ,NZD,Subscription,2025-05-01,2025-05-31,1705.60
+INV-102594,C10070,Lowmarsh Community Foundation,Non-profit,CA,CAD,Subscription,2025-06-01,2025-07-01,1020.00
+INV-102713,C11638,County of Kingsfold,Municipal Government,US,USD,Subscription,2025-06-01,2025-07-16,2496.00
+INV-102779,C10525,County of Corrowmere,Municipal Government,AU,AUD,Subscription,2025-07-01,2025-07-31,14518.40
+INV-102823,C10994,Bayview Academy,K-12 Education,CA,CAD,Subscription,2025-07-01,2025-08-15,87776.00
+INV-102865,C11512,Silver Birch Electric Co-op,Utilities,NL,EUR,Subscription,2025-07-01,2025-07-31,3161.60
+INV-102921,C10259,Alderbank Water Utility,Utilities,CA,CAD,Subscription,2025-08-01,2025-08-31,7144.80
+INV-103058,C11442,City of Marrowfield,Municipal Government,CA,CAD,Professional Services,2025-08-26,2025-10-25,5909.38
+INV-103077,C10273,Corrowmere Contracting,Construction,US,USD,Subscription,2025-09-01,2025-10-01,1664.00
+INV-103094,C10476,District of Glenmoor,Municipal Government,NL,EUR,Subscription,2025-09-01,2025-10-31,6021.60
+INV-103131,C10875,Village of Ironvale,Municipal Government,CA,CAD,Subscription,2025-09-01,2025-10-01,12885.60
+INV-103145,C11057,Highland Hotel Group,Hospitality,AU,AUD,Subscription,2025-09-01,2025-09-16,16016.00
+INV-103239,C10238,Quarry Bend Community Foundation,Non-profit,CA,CAD,Subscription,2025-10-01,2025-10-31,1736.80
+INV-103335,C11358,Sterling & Partners Legal,Legal Services,US,USD,Subscription,2025-10-01,2025-10-31,3224.00
+INV-103380,C11785,Northstar Electric Co-op,Utilities,AU,AUD,Professional Services,2025-10-03,2025-11-02,2529.34
+INV-103427,C10455,Lakeside Construction Ltd,Construction,AU,AUD,Subscription,2025-11-01,2025-12-01,852.80
+INV-103432,C10511,Prairie Academy,K-12 Education,CA,CAD,Subscription,2025-11-01,2025-12-16,3276.00
+INV-103461,C10819,Village of Hollin Ridge,Municipal Government,CA,CAD,Subscription,2025-11-01,2025-12-31,24544.00
+INV-103472,C10945,Riverbend & Partners Legal,Legal Services,CA,CAD,Subscription,2025-11-01,2025-12-01,676.00
+INV-103619,C10847,Sterling Youth Trust,Non-profit,US,USD,Subscription,2025-12-01,2025-12-31,1206.40
+INV-103641,C11127,Town of Foxmeadow,Municipal Government,AU,AUD,Subscription,2025-12-01,2025-12-31,2080.00
+INV-103790,C11001,Highland Eye Care,Healthcare Clinics,US,USD,Subscription,2026-01-01,2026-01-31,1946.88
+INV-103867,C10574,Riverbend Youth Trust,Non-profit,DE,EUR,Professional Services,2026-01-08,2026-02-07,5843.37
+INV-104113,C10777,Northcliff Resort & Spa,Hospitality,DE,EUR,Subscription,2026-03-01,2026-03-31,5213.31
+INV-104184,C11638,County of Kingsfold,Municipal Government,US,USD,Subscription,2026-03-01,2026-04-15,2595.84
+INV-104318,C11120,Copper Builders,Construction,AU,AUD,Subscription,2026-04-01,2026-05-31,4542.72
+INV-104402,C10077,Lakeside Academy,K-12 Education,US,USD,Subscription,2026-05-01,2026-05-31,1430.00
+INV-104435,C10497,Blue Heron Electric Co-op,Utilities,NL,EUR,Subscription,2026-05-01,2026-05-31,2552.58
+INV-104519,C11484,Evergreen Family Clinic,Healthcare Clinics,GB,GBP,Subscription,2026-05-01,2026-05-31,2228.10
+INV-104557,C11211,County of Pinecrest Hollow,Municipal Government,CA,CAD,Professional Services,2026-05-10,2026-06-09,3292.24
+INV-104576,C10210,Bright Inns,Hospitality,US,USD,Subscription,2026-06-01,2026-07-01,374.40
+INV-104674,C11379,Blue Heron Youth Trust,Non-profit,CA,CAD,Subscription,2026-06-01,2026-07-01,1254.66
+INV-104744,C10119,Ashbrook School District,K-12 Education,GB,GBP,Subscription,2026-07-01,2026-08-15,1157.31
+INV-104837,C11113,Pinecrest Hollow School District,K-12 Education,US,USD,Subscription,2026-07-01,2026-08-15,3374.59
+INV-104848,C11267,City of Corrowmere,Municipal Government,NL,EUR,Subscription,2026-07-01,2026-08-30,6750.00
+INV-104923,C10028,Summit Law LLP,Legal Services,GB,GBP,Subscription,2026-08-01,2026-08-31,724.67
+INV-104960,C10476,District of Glenmoor,Municipal Government,NL,EUR,Subscription,2026-08-01,2026-09-30,6262.46
+INV-104996,C10854,Northstar Builders,Construction,US,USD,Subscription,2026-08-01,2026-09-30,1211.39
+INV-105028,C11267,City of Corrowmere,Municipal Government,NL,EUR,Subscription,2026-08-01,2026-09-30,6750.00
+INV-105032,C11316,Oakhurst Vale Unified Schools,K-12 Education,US,USD,Subscription,2026-08-01,2026-08-31,1080.00
+INV-105100,C10077,Lakeside Academy,K-12 Education,US,USD,Subscription,2026-09-01,2026-10-01,1430.00
+INV-105121,C10336,Lowmarsh School District,K-12 Education,NL,EUR,Subscription,2026-09-01,2026-10-16,35909.12
+INV-105127,C10392,County of Hollin Ridge,Municipal Government,US,USD,Subscription,2026-09-01,2026-10-16,1925.25
+INV-105135,C10476,District of Glenmoor,Municipal Government,NL,EUR,Subscription,2026-09-01,2026-10-31,6262.46
+INV-105136,C10490,Granite Academy,K-12 Education,US,USD,Subscription,2026-09-01,2026-10-16,1611.58
+INV-105165,C10784,Foxmeadow Public Utilities,Utilities,US,USD,Subscription,2026-09-01,2026-10-01,3547.65
+INV-105170,C10854,Northstar Builders,Construction,US,USD,Subscription,2026-09-01,2026-10-31,1211.39
+INV-105195,C11141,Kingsfold Contracting,Construction,CA,CAD,Subscription,2026-09-01,2026-10-31,64247.04
+INV-105196,C11148,Pinecrest Hollow Contracting,Construction,CA,CAD,Subscription,2026-09-01,2026-10-31,3374.59
+INV-105200,C11183,Corrowmere Physiotherapy,Healthcare Clinics,US,USD,Subscription,2026-09-01,2026-10-01,2109.12
+INV-105205,C11260,Westerfold Unified Schools,K-12 Education,US,USD,Subscription,2026-09-01,2026-10-01,443.46
+INV-105206,C11267,City of Corrowmere,Municipal Government,NL,EUR,Subscription,2026-09-01,2026-10-31,7020.00
+INV-105222,C11442,City of Marrowfield,Municipal Government,CA,CAD,Subscription,2026-09-01,2026-10-31,3277.25
+INV-105230,C11540,Hartwell Downs School District,K-12 Education,GB,GBP,Subscription,2026-09-01,2026-10-01,5115.97
+INV-105237,C11589,Village of Drystone,Municipal Government,NL,EUR,Subscription,2026-09-01,2026-10-16,8490.56
+INV-105265,C10098,Dunhaven Unified Schools,K-12 Education,US,USD,Professional Services,2026-09-17,2026-11-01,4738.29
+INV-105273,C10014,Riverbend Academy,K-12 Education,US,USD,Subscription,2026-10-01,2026-10-31,32015.36
+INV-105279,C10070,Lowmarsh Community Foundation,Non-profit,CA,CAD,Subscription,2026-10-01,2026-10-31,1060.80
+INV-105282,C10098,Dunhaven Unified Schools,K-12 Education,US,USD,Subscription,2026-10-01,2026-11-15,15466.88
+INV-105284,C10119,Ashbrook School District,K-12 Education,GB,GBP,Subscription,2026-10-01,2026-11-15,1157.31
+INV-105289,C10175,Alderbank Unified Schools,K-12 Education,CA,CAD,Subscription,2026-10-01,2026-10-31,4218.24
+INV-105292,C10217,Willow Builders,Construction,US,USD,Subscription,2026-10-01,2026-11-30,7030.40
+INV-105293,C10224,Bayview Food Bank,Non-profit,GB,GBP,Subscription,2026-10-01,2026-10-31,1341.18
+INV-105294,C10231,Tidewater Construction Ltd,Construction,US,USD,Subscription,2026-10-01,2026-10-31,1924.00
+INV-105299,C10273,Corrowmere Contracting,Construction,US,USD,Subscription,2026-10-01,2026-10-31,1730.56
+INV-105304,C10350,Summit Builders,Construction,US,USD,Subscription,2026-10-01,2026-11-30,530.40
+INV-105309,C10392,County of Hollin Ridge,Municipal Government,US,USD,Subscription,2026-10-01,2026-11-15,1925.25
+INV-105314,C10448,Village of Hartwell Downs,Municipal Government,NL,EUR,Subscription,2026-10-01,2026-11-15,2260.54
+INV-105317,C10476,District of Glenmoor,Municipal Government,NL,EUR,Subscription,2026-10-01,2026-11-30,6262.46
+INV-105320,C10511,Prairie Academy,K-12 Education,CA,CAD,Subscription,2026-10-01,2026-11-15,3407.04
+INV-105334,C10651,Highland Academy,K-12 Education,GB,GBP,Subscription,2026-10-01,2026-10-31,713.86
+INV-105338,C10686,Oakhurst Vale Contracting,Construction,CA,CAD,Subscription,2026-10-01,2026-10-31,5600.00
+INV-105339,C10686,Oakhurst Vale Contracting,Construction,CA,CAD,Professional Services,2026-10-01,2026-10-31,1231.22
+INV-105341,C10707,Hartwell Downs Contracting,Construction,CA,CAD,Subscription,2026-10-01,2026-10-31,3471.94
+INV-105343,C10735,Hartwell Downs Public Utilities,Utilities,NL,EUR,Subscription,2026-10-01,2026-10-31,6240.83
+INV-105345,C10763,District of Westerfold,Municipal Government,US,USD,Subscription,2026-10-01,2026-11-30,2379.52
+INV-105349,C10791,Tidewater Academy,K-12 Education,CA,CAD,Subscription,2026-10-01,2026-10-31,8858.30
+INV-105351,C10812,Evergreen Eye Care,Healthcare Clinics,CA,CAD,Subscription,2026-10-01,2026-10-31,3893.76
+INV-105355,C10854,Northstar Builders,Construction,US,USD,Subscription,2026-10-01,2026-11-30,1211.39
+INV-105357,C10875,Village of Ironvale,Municipal Government,CA,CAD,Subscription,2026-10-01,2026-10-31,13401.02
+INV-105359,C10889,Harbor Construction Ltd,Construction,DE,EUR,Subscription,2026-10-01,2026-10-31,4185.79
+INV-105362,C10910,Township of Mistlecombe,Municipal Government,CA,CAD,Subscription,2026-10-01,2026-11-30,3179.90
+INV-105363,C10917,Cedar Construction Ltd,Construction,US,USD,Subscription,2026-10-01,2026-10-31,4434.56
+INV-105370,C11001,Highland Eye Care,Healthcare Clinics,US,USD,Subscription,2026-10-01,2026-10-31,1946.88
+INV-105378,C11085,Township of Yarrowdale,Municipal Government,CA,CAD,Subscription,2026-10-01,2026-11-30,5920.00
+INV-105380,C11113,Pinecrest Hollow School District,K-12 Education,US,USD,Subscription,2026-10-01,2026-11-15,3374.59
+INV-105381,C11120,Copper Builders,Construction,AU,AUD,Subscription,2026-10-01,2026-11-30,4542.72
+INV-105384,C11148,Pinecrest Hollow Contracting,Construction,CA,CAD,Subscription,2026-10-01,2026-11-30,3374.59
+INV-105385,C11155,Copper Dental Group,Healthcare Clinics,AU,AUD,Subscription,2026-10-01,2026-10-31,1438.53
+INV-105391,C11225,Yarrowdale School District,K-12 Education,CA,CAD,Subscription,2026-10-01,2026-10-31,3560.00
+INV-105392,C11260,Westerfold Unified Schools,K-12 Education,US,USD,Subscription,2026-10-01,2026-10-31,443.46
+INV-105393,C11267,City of Corrowmere,Municipal Government,NL,EUR,Subscription,2026-10-01,2026-11-30,7020.00
+INV-105394,C11274,County of Ivywick,Municipal Government,CA,CAD,Subscription,2026-10-01,2026-11-15,60569.60
+INV-105398,C11309,Bright Law LLP,Legal Services,DE,EUR,Subscription,2026-10-01,2026-10-31,2022.59
+INV-105406,C11393,Westerfold School District,K-12 Education,AU,AUD,Subscription,2026-10-01,2026-11-15,1965.60
+INV-105412,C11442,City of Marrowfield,Municipal Government,CA,CAD,Subscription,2026-10-01,2026-11-30,3277.25
+INV-105413,C11456,Highland Construction Ltd,Construction,NL,EUR,Subscription,2026-10-01,2026-11-30,8008.00
+INV-105414,C11470,City of Ironvale,Municipal Government,CA,CAD,Subscription,2026-10-01,2026-11-15,5873.09
+INV-105419,C11519,District of Ironvale,Municipal Government,CA,CAD,Subscription,2026-10-01,2026-11-15,1979.33
+INV-105421,C11540,Hartwell Downs School District,K-12 Education,GB,GBP,Subscription,2026-10-01,2026-10-31,5115.97
+INV-105424,C11561,Juniper Bay Community Foundation,Non-profit,CA,CAD,Subscription,2026-10-01,2026-10-31,1120.00
+INV-105428,C11589,Village of Drystone,Municipal Government,NL,EUR,Subscription,2026-10-01,2026-11-15,8490.56
+INV-105441,C11722,Brindlewood Unified Schools,K-12 Education,SE,SEK,Subscription,2026-10-01,2026-11-15,39121.47
+INV-105443,C11736,Bayview Builders,Construction,CA,CAD,Subscription,2026-10-01,2026-10-31,3937.02
+INV-105447,C11778,Crescent Academy,K-12 Education,GB,GBP,Subscription,2026-10-01,2026-11-15,1114.05
+INV-105448,C11792,Silver Birch Food Bank,Non-profit,CA,CAD,Subscription,2026-10-01,2026-10-31,2812.16
+INV-105449,C11806,Meadow Academy,K-12 Education,US,USD,Subscription,2026-10-01,2026-11-15,1957.70
+INV-105454,C10322,Copper & Partners Legal,Legal Services,AU,AUD,Professional Services,2026-10-08,2026-11-07,17873.39
+INV-105455,C10399,Blue Heron Academy,K-12 Education,US,USD,Professional Services,2026-10-09,2026-11-08,4452.07
+INV-105456,C10189,Redwood Academy,K-12 Education,CA,CAD,Professional Services,2026-10-11,2026-11-25,2615.24
+INV-105457,C11806,Meadow Academy,K-12 Education,US,USD,Professional Services,2026-10-17,2026-12-01,4445.20
+INV-105460,C10000,Bramblegate Legal Aid,Legal Services,CA,CAD,Subscription,2026-11-01,2026-12-01,778.75
+INV-105462,C10021,Crescent Hotel Group,Hospitality,CA,CAD,Subscription,2026-11-01,2026-12-01,1016.70
+INV-105463,C10028,Summit Law LLP,Legal Services,GB,GBP,Subscription,2026-11-01,2026-12-01,724.67
+INV-105464,C10042,Aspen & Partners Legal,Legal Services,GB,GBP,Subscription,2026-11-01,2026-12-01,876.10
+INV-105465,C10049,Marrowfield Public Utilities,Utilities,CA,CAD,Subscription,2026-11-01,2026-12-01,5200.00
+INV-105467,C10070,Lowmarsh Community Foundation,Non-profit,CA,CAD,Subscription,2026-11-01,2026-12-01,1060.80
+INV-105470,C10091,Cedar Family Clinic,Healthcare Clinics,NZ,NZD,Subscription,2026-11-01,2026-12-01,1773.82
+INV-105471,C10112,Bright Hotel Group,Hospitality,US,USD,Subscription,2026-11-01,2026-12-01,590.00
+INV-105472,C10119,Ashbrook School District,K-12 Education,GB,GBP,Subscription,2026-11-01,2026-12-16,1157.31
+INV-105473,C10133,Mistlecombe Water Utility,Utilities,GB,GBP,Subscription,2026-11-01,2026-12-01,13890.00
+INV-105475,C10154,Foxmeadow Physiotherapy,Healthcare Clinics,CA,CAD,Subscription,2026-11-01,2026-12-01,3169.09
+INV-105476,C10203,Mistlecombe Unified Schools,K-12 Education,AU,AUD,Subscription,2026-11-01,2026-12-16,3370.00
+INV-105477,C10210,Bright Inns,Hospitality,US,USD,Subscription,2026-11-01,2026-12-01,374.40
+INV-105478,C10224,Bayview Food Bank,Non-profit,GB,GBP,Subscription,2026-11-01,2026-12-01,1341.18
+INV-105479,C10231,Tidewater Construction Ltd,Construction,US,USD,Subscription,2026-11-01,2026-12-01,1924.00
+INV-105480,C10238,Quarry Bend Community Foundation,Non-profit,CA,CAD,Subscription,2026-11-01,2026-12-01,1806.27
+INV-105483,C10259,Alderbank Water Utility,Utilities,CA,CAD,Subscription,2026-11-01,2026-12-01,7430.59
+INV-105484,C10273,Corrowmere Contracting,Construction,US,USD,Subscription,2026-11-01,2026-12-01,1730.56
+INV-105485,C10287,Umberlee School District,K-12 Education,US,USD,Subscription,2026-11-01,2026-12-01,82600.00
+INV-105489,C10350,Summit Builders,Construction,US,USD,Subscription,2026-11-01,2026-12-31,551.62
+INV-105490,C10357,Crescent Food Bank,Non-profit,US,USD,Subscription,2026-11-01,2026-12-01,1460.16
+INV-105492,C10378,Redwood Eye Care,Healthcare Clinics,CA,CAD,Subscription,2026-11-01,2026-12-01,3240.00
+INV-105494,C10392,County of Hollin Ridge,Municipal Government,US,USD,Subscription,2026-11-01,2026-12-16,1925.25
+INV-105495,C10406,Harbor Youth Trust,Non-profit,US,USD,Subscription,2026-11-01,2026-12-01,2920.32
+INV-105499,C10441,Alderbank Physiotherapy,Healthcare Clinics,AU,AUD,Subscription,2026-11-01,2026-12-01,3223.17
+INV-105500,C10448,Village of Hartwell Downs,Municipal Government,NL,EUR,Subscription,2026-11-01,2026-12-16,2260.54
+INV-105501,C10455,Lakeside Construction Ltd,Construction,AU,AUD,Subscription,2026-11-01,2026-12-01,886.91
+INV-105502,C10462,Coldspring Fen Community Foundation,Non-profit,DE,EUR,Subscription,2026-11-01,2026-12-01,2379.52
+INV-105503,C10476,District of Glenmoor,Municipal Government,NL,EUR,Subscription,2026-11-01,2026-12-31,6262.46
+INV-105504,C10490,Granite Academy,K-12 Education,US,USD,Subscription,2026-11-01,2026-12-16,1611.58
+INV-105505,C10497,Blue Heron Electric Co-op,Utilities,NL,EUR,Subscription,2026-11-01,2026-12-01,2552.58
+INV-105506,C10511,Prairie Academy,K-12 Education,CA,CAD,Subscription,2026-11-01,2026-12-16,3407.04
+INV-105508,C10525,County of Corrowmere,Municipal Government,AU,AUD,Subscription,2026-11-01,2026-12-01,15099.14
+INV-105510,C10539,Thornbury Cross Physiotherapy,Healthcare Clinics,GB,GBP,Subscription,2026-11-01,2026-12-01,1795.46
+INV-105511,C10546,Northcliff Legal Aid,Legal Services,SE,SEK,Subscription,2026-11-01,2026-12-01,42625.86
+INV-105512,C10553,Foxmeadow Water Utility,Utilities,GB,GBP,Subscription,2026-11-01,2026-12-01,5278.21
+INV-105513,C10560,Meadow Law LLP,Legal Services,DE,EUR,Subscription,2026-11-01,2026-12-01,1081.60
+INV-105514,C10574,Riverbend Youth Trust,Non-profit,DE,EUR,Subscription,2026-11-01,2026-12-01,1427.71
+INV-105516,C10609,Blue Heron Hotel Group,Hospitality,US,USD,Subscription,2026-11-01,2026-12-01,32900.00
+INV-105517,C10616,City of Dunhaven,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-01,5191.68
+INV-105518,C10630,Glenmoor Regional Transit,Public Transit,US,USD,Subscription,2026-11-01,2026-12-16,7289.98
+INV-105519,C10644,Sterling Law LLP,Legal Services,US,USD,Subscription,2026-11-01,2026-12-01,1268.80
+INV-105520,C10651,Highland Academy,K-12 Education,GB,GBP,Subscription,2026-11-01,2026-12-01,713.86
+INV-105522,C10672,Township of Fernleigh,Municipal Government,DE,EUR,Subscription,2026-11-01,2026-12-31,56026.88
+INV-105523,C10679,Bayview Valley Transit,Public Transit,SE,SEK,Subscription,2026-11-01,2026-12-01,11205.38
+INV-105524,C10686,Oakhurst Vale Contracting,Construction,CA,CAD,Subscription,2026-11-01,2026-12-01,5600.00
+INV-105526,C10707,Hartwell Downs Contracting,Construction,CA,CAD,Subscription,2026-11-01,2026-12-01,3471.94
+INV-105527,C10714,Northcliff Unified Schools,K-12 Education,NZ,NZD,Subscription,2026-11-01,2026-12-16,21307.52
+INV-105528,C10721,Sterling Dental Group,Healthcare Clinics,CA,CAD,Subscription,2026-11-01,2026-12-01,36017.28
+INV-105530,C10735,Hartwell Downs Public Utilities,Utilities,NL,EUR,Subscription,2026-11-01,2026-12-01,6240.83
+INV-105531,C10756,Town of Lowmarsh,Municipal Government,NL,EUR,Subscription,2026-11-01,2026-12-16,4293.95
+INV-105532,C10763,District of Westerfold,Municipal Government,US,USD,Subscription,2026-11-01,2026-12-31,2379.52
+INV-105533,C10770,Prairie Food Bank,Non-profit,SE,SEK,Subscription,2026-11-01,2026-12-01,8750.14
+INV-105534,C10777,Northcliff Resort & Spa,Hospitality,DE,EUR,Subscription,2026-11-01,2026-12-01,5213.31
+INV-105535,C10784,Foxmeadow Public Utilities,Utilities,US,USD,Subscription,2026-11-01,2026-12-01,3547.65
+INV-105536,C10791,Tidewater Academy,K-12 Education,CA,CAD,Subscription,2026-11-01,2026-12-01,8858.30
+INV-105537,C10805,Sterling Academy,K-12 Education,GB,GBP,Subscription,2026-11-01,2026-12-01,500.00
+INV-105538,C10819,Village of Hollin Ridge,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-31,25525.76
+INV-105540,C10840,Aspen Academy,K-12 Education,DE,EUR,Subscription,2026-11-01,2026-12-01,3420.00
+INV-105541,C10847,Sterling Youth Trust,Non-profit,US,USD,Subscription,2026-11-01,2026-12-01,1254.66
+INV-105542,C10854,Northstar Builders,Construction,US,USD,Subscription,2026-11-01,2026-12-31,1211.39
+INV-105543,C10868,Eastmarch Public Utilities,Utilities,NL,EUR,Subscription,2026-11-01,2026-12-01,1979.33
+INV-105544,C10875,Village of Ironvale,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-01,13401.02
+INV-105545,C10882,Township of Oakhurst Vale,Municipal Government,NZ,NZD,Subscription,2026-11-01,2026-12-16,1838.72
+INV-105546,C10889,Harbor Construction Ltd,Construction,DE,EUR,Subscription,2026-11-01,2026-12-01,4185.79
+INV-105548,C10903,Bright Eye Care,Healthcare Clinics,GB,GBP,Subscription,2026-11-01,2026-12-01,1600.00
+INV-105549,C10910,Township of Mistlecombe,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-31,3179.90
+INV-105551,C10945,Riverbend & Partners Legal,Legal Services,CA,CAD,Subscription,2026-11-01,2026-12-01,703.04
+INV-105553,C10980,Dunhaven Public Utilities,Utilities,NL,EUR,Subscription,2026-11-01,2026-12-01,3136.64
+INV-105554,C11001,Highland Eye Care,Healthcare Clinics,US,USD,Subscription,2026-11-01,2026-12-01,1946.88
+INV-105555,C11015,Redwood Electric Co-op,Utilities,US,USD,Subscription,2026-11-01,2026-12-01,57324.80
+INV-105560,C11071,Tidewater Dental Group,Healthcare Clinics,US,USD,Subscription,2026-11-01,2026-12-01,1341.18
+INV-105561,C11078,Tidewater Electric Co-op,Utilities,DE,EUR,Subscription,2026-11-01,2026-12-01,2271.36
+INV-105562,C11085,Township of Yarrowdale,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-31,5920.00
+INV-105563,C11099,Bramblegate Public Utilities,Utilities,AU,AUD,Subscription,2026-11-01,2026-12-01,85554.56
+INV-105564,C11106,Evergreen Valley Transit,Public Transit,US,USD,Subscription,2026-11-01,2026-12-01,8771.78
+INV-105565,C11113,Pinecrest Hollow School District,K-12 Education,US,USD,Subscription,2026-11-01,2026-12-16,3374.59
+INV-105566,C11127,Town of Foxmeadow,Municipal Government,AU,AUD,Subscription,2026-11-01,2026-12-01,2163.20
+INV-105567,C11148,Pinecrest Hollow Contracting,Construction,CA,CAD,Subscription,2026-11-01,2026-12-31,3374.59
+INV-105568,C11155,Copper Dental Group,Healthcare Clinics,AU,AUD,Subscription,2026-11-01,2026-12-01,1438.53
+INV-105569,C11169,Cedar & Partners Legal,Legal Services,US,USD,Subscription,2026-11-01,2026-12-01,1557.50
+INV-105572,C11190,Granite & Partners Legal,Legal Services,AU,AUD,Subscription,2026-11-01,2026-12-01,3190.72
+INV-105573,C11197,Harbor Academy,K-12 Education,NL,EUR,Subscription,2026-11-01,2026-12-01,4310.00
+INV-105574,C11204,City of Bramblegate,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-01,57973.76
+INV-105575,C11225,Yarrowdale School District,K-12 Education,CA,CAD,Subscription,2026-11-01,2026-12-01,3560.00
+INV-105577,C11260,Westerfold Unified Schools,K-12 Education,US,USD,Subscription,2026-11-01,2026-12-01,443.46
+INV-105578,C11267,City of Corrowmere,Municipal Government,NL,EUR,Subscription,2026-11-01,2026-12-31,7020.00
+INV-105581,C11309,Bright Law LLP,Legal Services,DE,EUR,Subscription,2026-11-01,2026-12-01,2022.59
+INV-105582,C11316,Oakhurst Vale Unified Schools,K-12 Education,US,USD,Subscription,2026-11-01,2026-12-01,1080.00
+INV-105583,C11323,Foxmeadow Community Foundation,Non-profit,AU,AUD,Subscription,2026-11-01,2026-12-01,2422.78
+INV-105584,C11330,District of Rookwood,Municipal Government,NZ,NZD,Subscription,2026-11-01,2026-12-31,6814.08
+INV-105585,C11337,Tidewater Valley Transit,Public Transit,CA,CAD,Subscription,2026-11-01,2026-12-01,17274.40
+INV-105586,C11358,Sterling & Partners Legal,Legal Services,US,USD,Subscription,2026-11-01,2026-12-01,3352.96
+INV-105587,C11372,Zephyr Lake Public Utilities,Utilities,US,USD,Subscription,2026-11-01,2026-12-01,6262.46
+INV-105589,C11393,Westerfold School District,K-12 Education,AU,AUD,Subscription,2026-11-01,2026-12-16,1965.60
+INV-105590,C11407,Lakeside Builders,Construction,CA,CAD,Subscription,2026-11-01,2026-12-01,1557.50
+INV-105591,C11414,Alderbank Public Utilities,Utilities,CA,CAD,Subscription,2026-11-01,2026-12-01,11172.93
+INV-105593,C11428,Village of Ashbrook,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-31,22568.00
+INV-105595,C11442,City of Marrowfield,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-31,3277.25
+INV-105596,C11470,City of Ironvale,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-16,5873.09
+INV-105598,C11505,Lakeside Valley Transit,Public Transit,CA,CAD,Subscription,2026-11-01,2026-12-01,7603.65
+INV-105600,C11519,District of Ironvale,Municipal Government,CA,CAD,Subscription,2026-11-01,2026-12-16,1979.33
+INV-105601,C11533,Highland Valley Transit,Public Transit,CA,CAD,Subscription,2026-11-01,2026-12-01,10088.00
+INV-105602,C11540,Hartwell Downs School District,K-12 Education,GB,GBP,Subscription,2026-11-01,2026-12-01,5115.97
+INV-105604,C11554,Pinecrest Hollow Community Foundation,Non-profit,US,USD,Subscription,2026-11-01,2026-12-01,1206.40
+INV-105605,C11561,Juniper Bay Community Foundation,Non-profit,CA,CAD,Subscription,2026-11-01,2026-12-01,1120.00
+INV-105607,C11575,Hollin Ridge Legal Aid,Legal Services,GB,GBP,Subscription,2026-11-01,2026-12-01,4402.11
+INV-105608,C11582,Zephyr Lake Contracting,Construction,US,USD,Subscription,2026-11-01,2026-12-01,832.83
+INV-105609,C11589,Village of Drystone,Municipal Government,NL,EUR,Subscription,2026-11-01,2026-12-16,8490.56
+INV-105610,C11596,Redwood Food Bank,Non-profit,US,USD,Subscription,2026-11-01,2026-12-01,757.12
+INV-105612,C11610,Ivywick Legal Aid,Legal Services,CA,CAD,Subscription,2026-11-01,2026-12-01,1773.82
+INV-105614,C11624,Thornbury Cross Transit Authority,Public Transit,GB,GBP,Subscription,2026-11-01,2026-12-01,9918.27
+INV-105615,C11638,County of Kingsfold,Municipal Government,US,USD,Subscription,2026-11-01,2026-12-16,2595.84
+INV-105616,C11645,Harbor Inns,Hospitality,US,USD,Subscription,2026-11-01,2026-12-01,659.78
+INV-105619,C11708,Rookwood Legal Aid,Legal Services,US,USD,Subscription,2026-11-01,2026-12-01,1297.92
+INV-105620,C11715,Falcon Food Bank,Non-profit,US,USD,Subscription,2026-11-01,2026-12-01,1211.39
+INV-105621,C11722,Brindlewood Unified Schools,K-12 Education,SE,SEK,Subscription,2026-11-01,2026-12-16,39121.47
+INV-105622,C11729,Marrowfield Legal Aid,Legal Services,US,USD,Subscription,2026-11-01,2026-12-01,800.38
+INV-105623,C11736,Bayview Builders,Construction,CA,CAD,Subscription,2026-11-01,2026-12-01,3937.02
+INV-105624,C11750,Village of Eastmarch,Municipal Government,US,USD,Subscription,2026-11-01,2026-12-01,1726.40
+INV-105625,C11757,Village of Bramblegate,Municipal Government,US,USD,Subscription,2026-11-01,2026-12-01,5343.10
+INV-105626,C11764,Umberlee Regional Transit,Public Transit,NZ,NZD,Subscription,2026-11-01,2026-12-01,5591.87
+INV-105627,C11778,Crescent Academy,K-12 Education,GB,GBP,Subscription,2026-11-01,2026-12-16,1114.05
+INV-105629,C11806,Meadow Academy,K-12 Education,US,USD,Subscription,2026-11-01,2026-12-16,1957.70
+INV-105632,C10042,Aspen & Partners Legal,Legal Services,GB,GBP,Professional Services,2026-11-07,2026-12-07,8578.03
+INV-105633,C10777,Northcliff Resort & Spa,Hospitality,DE,EUR,Professional Services,2026-11-07,2026-12-07,3838.65
+INV-105634,C10560,Meadow Law LLP,Legal Services,DE,EUR,Professional Services,2026-11-11,2026-12-11,1539.19
+INV-105636,C11190,Granite & Partners Legal,Legal Services,AU,AUD,Professional Services,2026-11-11,2026-12-11,7556.78
+INV-105637,C11204,City of Bramblegate,Municipal Government,CA,CAD,Professional Services,2026-11-11,2026-12-11,4333.74
+INV-105638,C11197,Harbor Academy,K-12 Education,NL,EUR,Professional Services,2026-11-19,2026-12-19,6755.26
+INV-105639,C11729,Marrowfield Legal Aid,Legal Services,US,USD,Professional Services,2026-11-19,2026-12-19,5251.13
+INV-105640,C11001,Highland Eye Care,Healthcare Clinics,US,USD,Professional Services,2026-11-23,2026-12-23,11208.24
+INV-105641,C11274,County of Ivywick,Municipal Government,CA,CAD,Professional Services,2026-11-23,2027-01-07,8746.53
+INV-105643,C10882,Township of Oakhurst Vale,Municipal Government,NZ,NZD,Professional Services,2026-11-26,2027-01-10,7488.76
